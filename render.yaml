@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: quickcart-nigeria
+    env: node
+    region: oregon
+    plan: free
+    buildCommand: npm install
+    startCommand: node server.js
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: CLAUDE_API_KEY
+        sync: false
+      - key: PAYSTACK_PUBLIC_KEY
+        value: pk_live_1d3267660c9ae41a643c52a2d04493ea4e0e98ca
